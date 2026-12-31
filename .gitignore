@@ -1,0 +1,7 @@
+android/cle/
+dist/
+__pycache__/
+*.pem
+*.apk
+*.jsonl
+LISEZMOI.md
